@@ -1,4 +1,4 @@
-# Used Car Price Predictor – India (Enhanced)
+# Used Car Price Predictor – India
 
 Features: ML resale estimate; extra specs when present (mileage, engine, power, seats); historical purchase-price lookup; manual invoice price; seller asking price comparison; insurance, accident/flood damage, condition, service, tyre, repaint and modification scenario adjustments.
 
